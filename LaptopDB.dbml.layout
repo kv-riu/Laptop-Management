@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="DataClasses1">
+  <DataContextMoniker Name="/LaptopDBDataContext" />
+  <nestedChildShapes>
+    <classShape Id="d05efb7c-817b-41b4-977f-70418ee2959a" absoluteBounds="1.875, 0.875, 2, 2.5401025390625">
+      <DataClassMoniker Name="/LaptopDBDataContext/Laptop" />
+      <nestedChildShapes>
+        <elementListCompartment Id="03d9b167-928a-4946-bf72-774473d6eb27" absoluteBounds="1.8900000000000001, 1.335, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
